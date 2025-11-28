@@ -5,3 +5,5 @@ const server = http.createServer(function (req, res) {
 });
 
 server.listen(1000);
+//mangodb: bykuAp7ZMy8XYtE5
+//mongodb+srv://namaste_dev:<db_password>@namastenode.kjxat1t.mongodb.net/
