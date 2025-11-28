@@ -3,12 +3,14 @@ const { MongoClient } = require("mongodb");
 // import { MongoClient } from 'mongodb'
 
 // Connection URL
+// omsahoo
+// zJQPkO6AyDy1YKLO;
 const url =
-  "mongodb+srv://namaste_dev:bykuAp7ZMy8XYtE5@namastenode.kjxat1t.mongodb.net/";
+  "mongodb+srv://omsahoo:zJQPkO6AyDy1YKLO@mynode.yghkohf.mongodb.net/";
 const client = new MongoClient(url);
 
 // Database Name
-const dbName = "HelloDB";
+const dbName = "NamasteNodeJs";
 
 async function main() {
   // Use connect method to connect to the server
@@ -17,12 +19,12 @@ async function main() {
   const db = client.db(dbName);
   const collection = db.collection("User");
 
-  //   const data = {
-  //     first_name: "Smriti",
-  //     last_name: "Mandhana",
-  //     city: "Mumbai",
-  //     mobile: "9776080807",
-  //   };
+  const data = {
+    first_name: "Smriti",
+    last_name: "Mandhana",
+    city: "Mumbai",
+    mobile: "9776080807",
+  };
   //   const insertResult = await collection.insertOne(data);
   //   console.log(insertResult);
   //   const updateResult = await collection.updateMany(
